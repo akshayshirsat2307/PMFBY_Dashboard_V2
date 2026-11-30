@@ -97,7 +97,7 @@ if not attachments:
 msg = EmailMessage()
 
 msg["Subject"] = (
-    f"PMFBY Weekly Rabi District Data - "
+    f"PMFBY Weekly Kharif / Rabi District Data - "
     f"{date_display}"
 )
 
