@@ -98,7 +98,7 @@ jobs:
           SENDER_PASSWORD: ${{ secrets.SENDER_PASSWORD }}
 
         run: |
-          python mail_pmfby_dashboard.py
+          python mail_pmfby_dashboard_KH.py
 
       # ----------------------------------------------------------
       # 10. Commit CSV back into repository
